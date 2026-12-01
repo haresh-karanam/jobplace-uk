@@ -6,7 +6,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Jobplace.UK — Jobs across the UK, in one place. Part-time, full-time and internship roles, with student-friendly under-20-hours jobs first." />
+<meta name="description" content="Jobplace.UK — Jobs across the UK, in one place. Part-time, full-time and internship roles, with the hours shown where the employer states them." />
 <link rel="icon" href="data:," />
 <title>Jobplace.UK — Jobs across the UK, in one place</title>
 <style>
@@ -276,7 +276,7 @@
 <section class="hero" id="top">
   <div class="hero-in">
     <h1>Jobs across the UK, in one place</h1>
-    <p>Part-time, full-time and internship roles, direct from employers across the UK. Student and under-20-hours jobs are shown first.</p>
+    <p>Part-time, full-time and internship roles, direct from employers across the UK. Internship and part-time roles are shown first. Check the hours on each advert before you apply.</p>
     <form class="search-card" id="searchForm" role="search">
       <div class="search-row">
         <div class="field">
@@ -327,10 +327,11 @@
       </div>
     </div>
     <div class="toggles">
-      <label class="toggle"><input type="checkbox" id="fUnder20" aria-label="Under 20 hours only" /> Under 20 hours only</label>
+      <label class="toggle"><input type="checkbox" id="fUnder20" aria-label="Part-time only, check hours" /> Part-time (check hours)</label>
+      <label class="toggle"><input type="checkbox" id="fHours20" aria-label="Advertised hours 20 a week or fewer" /> Advertised 20 hours or fewer</label>
       <label class="toggle"><input type="checkbox" id="fRemote" aria-label="Remote only" /> Remote only</label>
     </div>
-    <p class="filters-note">“Under 20 hours” shows part-time roles — the kind of jobs that usually fit around study and the 20-hours-a-week student limit. Hours are not stated on every advert (the Retail Assistant role in Wigan states 12 hours/week), and part-time can sometimes be more than 20 hours, so always check the exact hours on the employer's own advert before applying. Internships and placements are full-time and are not included in this filter.</p>
+    <p class="filters-note">“Part-time (check hours)” shows roles the employer calls part-time. That is a job type, not a hours limit: part-time can be more than 20 hours a week. “Advertised 20 hours or fewer” shows only adverts that state their weekly hours (for example, Wigan Retail Assistant: 12 hours/week); adverts that do not state hours never match it and show “Hours not stated”. Always check the exact hours on the employer's advert and your contract before applying, and check any limits that apply to you.</p>
   </section>
 
   <div class="results-head" id="jobs">
@@ -342,7 +343,7 @@
   <div class="jobs" id="jobList"></div>
   <div class="empty" id="emptyState">
     <strong>No jobs match your search</strong>
-    <span id="emptyText">Try a different job title or location, or clear the filters to see all 26 jobs.</span>
+    <span id="emptyText">Try a different job title or location, or clear the filters to see all jobs.</span>
   </div>
 
   <section class="cta" aria-label="Join the WhatsApp group">
@@ -360,7 +361,7 @@
     <h2>About Jobplace.UK</h2>
     <div class="info-card">
       <p><strong>Jobplace.UK brings jobs across the UK into one place.</strong> Every listing here links directly to the employer's own careers site — no job portals in between — where you apply directly with the employer.</p>
-      <p>The list is built with students in mind: internship and part-time roles come first, and the “Under 20 hours” filter shows part-time roles for students who can work up to 20 hours a week in term time. Always check the exact hours on the original advert before applying.</p>
+      <p>Internship and part-time roles are listed first. Hours are shown only where the employer's advert states them, otherwise the card says “Hours not stated”. Jobplace.UK does not say whether a role suits your working-hours limits or your right to work: check the advert and the employer.</p>
       <p>Jobs were last updated on <strong>1 Dec 2026</strong>. Adverts can close at any time on the employer's own site, so if a role matters to you, apply sooner rather than later.</p>
     </div>
   </section>
@@ -391,8 +392,8 @@
       <p>Tap the blue <strong>Apply</strong> button on any job card. It takes you directly to that employer's own careers site, where you complete your application. No job portals in between. Jobplace.UK does not take applications itself.</p>
     </details>
     <details>
-      <summary>Which jobs fit the student 20-hours limit?</summary>
-      <p>Use the <strong>Under 20 hours only</strong> filter. It shows part-time roles, which usually fit around study. Internships and placements are full-time, so they are not in this filter — use the Internship job type for those. Hours are set by each employer and part-time can sometimes be over 20 hours, so always confirm the exact weekly hours on the original advert and in your contract before you start.</p>
+      <summary>How do I check the hours of a job?</summary>
+      <p>Each card shows the weekly hours when the employer states them, or “Hours not stated”. The <strong>Part-time (check hours)</strong> filter only picks roles the employer calls part-time, which can still be more than 20 hours. The <strong>Advertised 20 hours or fewer</strong> filter only picks adverts that state weekly hours of 20 or fewer. Confirm the exact hours on the employer's advert and in your contract, and check any limits that apply to your own situation.</p>
     </details>
     <details>
       <summary>Why is there no salary on some jobs?</summary>
@@ -459,7 +460,7 @@ var JOBS = [
   {n:14, title:"Support Worker — Sheffield", company:"Community Integrated Care", location:"Sheffield", salary:"£13.12 per hour", type:"part-time", category:"Care & Health", hours:"35 hours/week", remote:false, link:"https://careers.communityintegratedcare.co.uk/vacancies/25362/support-worker.html", desc:"Support 2 adults with learning disabilities in supported living, across day, evening and night shifts. Closes 4 Dec 2026."},
   {n:15, title:"Customer Delivery Driver", company:"Asda", location:"Slough", salary:"£13.10 per hour", type:"part-time", category:"Warehouse & Driving", hours:"20 hours/week", remote:false, link:"https://www.asda.jobs/jobs/customer-delivery-driver-in-slough.40923", desc:"Deliver online grocery orders to customers' doors. Full UK licence held 12+ months, max 6 points. Closes 9 Dec 2026."},
   {n:16, title:"Care Assistant — Raynes Park", company:"City & County Healthcare Group — London Care", location:"Raynes Park, London", salary:"£15.15/hr Mon–Fri, £15.35/hr Sat, £15.65/hr Sun", type:"part-time", category:"Care & Health", hours:null, remote:false, link:"https://jobs.smartrecruiters.com/CityCountyHealthcareGroupLtd/fc5c2464-244c-43f9-8684-77e5687553cc", desc:"Visit clients in their own homes to provide personal care, medication support, meals and companionship. Paid travel time. No visa sponsorship."},
-  {n:17, title:"Asset Data Analyst", company:"Bernicia", location:"North East", salary:"£32,253 per annum", type:"part-time", category:"IT & Data", hours:null, remote:false, link:"https://www.bernicia.com/careers/career-vacancies/324486/", desc:"Bernicia is looking for an asset data analyst to maintain and analyse asset and property data. Closes 5pm Fri 4 Dec 2026."},
+  {n:17, title:"Asset Data Analyst", company:"Bernicia", location:"Ashington or Durham", salary:"£32,253 per annum", type:"full-time", category:"IT & Data", hours:"37 hours/week", remote:false, link:"https://www.bernicia.com/careers/career-vacancies/324486/", desc:"Bernicia is looking for an asset data analyst to maintain and analyse asset and property data. Closes 5pm Fri 4 Dec 2026."},
   {n:18, title:"Care Assistant", company:"Radfield Home Care Camden Islington & Haringey", location:"Camden Town London", salary:null, type:"full-time", category:"Care & Health", hours:null, remote:false, link:"https://careers.radfieldhomecare.co.uk/jobs/5022265-care-assistant", desc:"Radfield Home Care specialises in personalised, private care for older people in their own home."},
   {n:19, title:"Care Assistant — Ashley House", company:"Bupa", location:"Cirencester, Gloucestershire", salary:"£13.10–£14.10 per hour", type:"full-time", category:"Care & Health", hours:"33 hours/week", remote:false, link:"https://careers.bupa.co.uk/search-jobs/care-homes/cirencester/care-assistant/R1197646", desc:"Person-centred personal care, companionship and support to residents in a nursing/residential care home."},
   {n:20, title:"Care Assistant – Nights — Norewood Lodge", company:"Bupa", location:"Portishead, Bristol", salary:"£13.10–£14.10 per hour", type:"full-time", category:"Care & Health", hours:"44 hours/week", remote:false, link:"https://careers.bupa.co.uk/search-jobs/care-homes/portishead/care-assistant/R1198470", desc:"Night-time person-centred care for residents over 50, including residential, nursing and palliative care."},
@@ -467,23 +468,23 @@ var JOBS = [
   {n:22, title:"Chilled Warehouse Operative", company:"Cotteswold Dairy", location:"Tewkesbury", salary:"£13.29 per hour", type:"full-time", category:"Warehouse & Driving", hours:"37.5 hours/week", remote:false, link:"https://careers.cotteswold-dairy.co.uk/vacancies/411/chilled-warehouse-operative.html", desc:"Pick, pack and rotate chilled dairy stock in a new chilled warehouse, with full training and progression to Checker/Team Leader/Forklift Driver."},
   {n:23, title:"Technology and Insight Administrator", company:"West Midlands Combined Authority", location:"Birmingham", salary:null, type:"full-time", category:"Admin", hours:null, remote:false, link:"https://careers.wmca.org.uk/jobs/job/Technology-and-Insight-Administrator/1057", desc:"Day-to-day admin support to the Technology & Insight Directorate — coordinating purchasing, financial records, meetings, technology/asset records and colleague IT support. Interviews weeks of 7 and 14 Dec 2026."},
   {n:24, title:"Customer Service Advisor (Voice)", company:"FirstGroup — First Customer Contact", location:"Sheffield city centre", salary:"£26,267 per annum", type:"full-time", category:"Customer Service", hours:"37.5 hours/week", remote:false, link:"https://careers.firstgroup.co.uk/jobs/customer-service-advisor-sheffield-england-united-kingdom-3aca8b10-4d7b-46f6-99d8-6a6a6775943e", desc:"First point of contact for rail passengers — handling enquiries, complaints, compensation and assisted travel by phone/email. Closes 4 Dec 2026."},
-  {n:25, title:"Systems & Data Analyst", company:"ALTEN", location:"Belfast", salary:"£22k - £29k per annum", type:"full-time", category:"IT & Data", hours:null, remote:false, link:"https://jobs.smartrecruiters.com/ALTEN/744000157411599-system-and-data-analyst-?trid=162ef3c2-cdcc-47a9-8327-c69d95269302", desc:"ALTEN is seeking a highly analytical Systems & Data Analyst."},
-  {n:26, title:"Catering Services Rating (Chef)", company:"Royal Navy", location:"UK", salary:"£27,282 - £67,201 per year", type:"part-time", category:"Hospitality & Food", hours:null, remote:false, link:"https://www.royalnavy.mod.uk/careers/roles/catering-services-rating", desc:"Launch a global career where your culinary skills directly support Royal Navy operations."},
+  {n:25, title:"Systems & Data Analyst", company:"ALTEN", location:"Belfast", salary:"£22k - £29k per annum", type:"full-time", category:"IT & Data", hours:null, remote:false, link:"https://jobs.smartrecruiters.com/ALTEN/744000157411599-system-and-data-analyst-?trid=162ef3c2-cdcc-47a9-8327-c69d95269302", desc:"ALTEN is seeking a highly analytical Systems & Data Analyst."}
 ];
 
 var POSTED = "1 Dec 2026";
 var TYPE_LABEL = {"part-time":"Part-time","full-time":"Full-time","internship":"Internship"};
 var TYPE_ORDER = {"internship":0,"part-time":1,"full-time":2};
 
-function isUnder20(job){
-  /* Part-time roles only, or a role whose stated hours are 20 or fewer.
-     Internships and placements are full-time, so they are not counted here. */
-  if(job.type === "part-time") return true;
-  if(job.hours){
-    var m = job.hours.match(/^(\d+)/);
-    if(m && parseInt(m[1],10) <= 20) return true;
-  }
-  return false;
+function isPartTime(job){
+  /* The employer calls the role part-time. A job type, not an hours limit. */
+  return job.type === "part-time";
+}
+function hoursAtMost20(job){
+  /* Only adverts that state weekly hours: every number in the stated hours must be 20 or fewer. */
+  if(!job.hours) return false;
+  var nums = job.hours.match(/\d+(?:\.\d+)?/g);
+  if(!nums) return false;
+  return nums.every(function(x){ return parseFloat(x) <= 20; });
 }
 
 var els = {
@@ -493,6 +494,7 @@ var els = {
   type: document.getElementById("fType"),
   sort: document.getElementById("fSort"),
   under20: document.getElementById("fUnder20"),
+  hours20: document.getElementById("fHours20"),
   remote: document.getElementById("fRemote"),
   list: document.getElementById("jobList"),
   count: document.getElementById("resultsCount"),
@@ -545,13 +547,12 @@ function buildCard(job){
   var pills = el("div","pills");
   pills.appendChild(el("span","pill type", TYPE_LABEL[job.type]));
   pills.appendChild(el("span","pill", job.category));
-  if(job.hours) pills.appendChild(el("span","pill", job.hours));
+  pills.appendChild(el("span","pill", job.hours ? job.hours : "Hours not stated"));
   if(job.type === "internship") pills.appendChild(el("span","pill student","Student role"));
-  else if(job.n === 7) pills.appendChild(el("span","pill student","Under 20 hrs"));
   card.appendChild(pills);
 
   var foot = el("div","card-foot");
-  foot.appendChild(el("span","posted","Posted " + POSTED));
+  foot.appendChild(el("span","posted","Added " + POSTED));
 
   var apply = el("a","btn-apply","Apply");
   apply.href = job.link;
@@ -576,7 +577,7 @@ function buildCard(job){
 
 function currentFiltersActive(){
   return els.q.value.trim() || els.qloc.value.trim() || els.cat.value || els.type.value ||
-         els.under20.checked || els.remote.checked;
+         els.under20.checked || els.hours20.checked || els.remote.checked;
 }
 
 function render(){
@@ -591,7 +592,8 @@ function render(){
     if(qloc && j.location.toLowerCase().indexOf(qloc) === -1) return false;
     if(els.cat.value && j.category !== els.cat.value) return false;
     if(els.type.value && j.type !== els.type.value) return false;
-    if(els.under20.checked && !isUnder20(j)) return false;
+    if(els.under20.checked && !isPartTime(j)) return false;
+    if(els.hours20.checked && !hoursAtMost20(j)) return false;
     if(els.remote.checked && !j.remote) return false;
     return true;
   });
@@ -601,7 +603,7 @@ function render(){
   } else if(els.sort.value === "company"){
     out.sort(function(a,b){ return a.company.localeCompare(b.company); });
   } else {
-    /* Newest first: all listed 1 Dec 2026; student / under-20-hours jobs first */
+    /* Newest first: all listed 1 Dec 2026; internships first, then part-time */
     out.sort(function(a,b){
       var d = TYPE_ORDER[a.type] - TYPE_ORDER[b.type];
       return d !== 0 ? d : a.n - b.n;
@@ -617,9 +619,9 @@ function render(){
 
   if(out.length === 0){
     els.empty.classList.add("show");
-    els.emptyText.textContent = els.remote.checked && !els.q.value.trim() && !els.qloc.value.trim() && !els.cat.value && !els.type.value && !els.under20.checked
-      ? "There are no remote jobs in the current list (updated 1 Dec 2026). Clear the Remote filter to see all 26 jobs."
-      : "Try a different job title or location, or clear the filters to see all 26 jobs.";
+    els.emptyText.textContent = els.remote.checked && !els.q.value.trim() && !els.qloc.value.trim() && !els.cat.value && !els.type.value && !els.under20.checked && !els.hours20.checked
+      ? "There are no remote jobs in the current list (updated 1 Dec 2026). Clear the Remote filter to see all " + JOBS.length + " jobs."
+      : "Try a different job title or location, or clear the filters to see all " + JOBS.length + " jobs.";
   } else {
     els.empty.classList.remove("show");
   }
@@ -627,7 +629,7 @@ function render(){
 }
 
 ["input","change"].forEach(function(evt){
-  [els.q, els.qloc, els.cat, els.type, els.sort, els.under20, els.remote].forEach(function(c){
+  [els.q, els.qloc, els.cat, els.type, els.sort, els.under20, els.hours20, els.remote].forEach(function(c){
     c.addEventListener(evt, render);
   });
 });
@@ -638,7 +640,7 @@ document.getElementById("searchForm").addEventListener("submit", function(e){
 });
 els.clear.addEventListener("click", function(){
   els.q.value = ""; els.qloc.value = ""; els.cat.value = ""; els.type.value = "";
-  els.under20.checked = false; els.remote.checked = false;
+  els.under20.checked = false; els.hours20.checked = false; els.remote.checked = false;
   render();
 });
 
